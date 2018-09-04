@@ -1,13 +1,13 @@
 # Setting up browser source overlays from scripts
 This guide assumes that you have installed a Chatbot script that includes an html overlay and that the script tab is set up properly. If you need a guide for that you can find one over [HERE](https://www.youtube.com/watch?v=l3FBpY-0880)
 
-- [Insert API key]()  
-- [Locate html URL]()  
-- [Add overlay to streaming software]()  
+- [Insert API key](https://github.com/castorr/Chatbot-Scripts/wiki/Adding-Browser-Sources/_edit#insert-api-key)  
+- [Locate html URL](https://github.com/castorr/Chatbot-Scripts/wiki/Adding-Browser-Sources/_edit#locate-html-url)  
+- [Add overlay to streaming software](https://github.com/castorr/Chatbot-Scripts/wiki/Adding-Browser-Sources/_edit#add-overlay-to-streaming-software)  
 
 ## Insert API key
 In Streamlabs Chatbot head over to the Scripts tab and locate the script you are setting up the overlay for. Right click said script and press `insert API key`, in the image below I decided to insert the API key for the CLP script.  
-![](https://i.imgur.com/WpYJk5M.png)  
+![](https://i.gyazo.com/1d55b57ea0b9e75e297780e8fbb7bd5e.gif)  
   
 A popup message will appear confirming the insertion of the API key, here simply press `Yes`  
 ![](https://i.imgur.com/RGMMiys.png)
