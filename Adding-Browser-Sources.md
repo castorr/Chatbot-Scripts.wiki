@@ -34,4 +34,8 @@ Now that the file is open it's completely normal to just see a blank page. Just 
 The final step to do is to add a new source in your streaming software, you want to add a browser source and insert the URL. You want to leave all the other settings in the browser source properties to default and make sure that `use local file` is **unchecked**.  
   
 Here is an example of how the properties for the browser source in Streamlabs OBS would look using the URL I copied earlier.
-![](https://i.imgur.com/8aDxlvg.png)
+![](https://i.imgur.com/8aDxlvg.png)  
+  
+  
+### Done  
+You are no all set up to use overlays from scripts in your stream, enjoy!
