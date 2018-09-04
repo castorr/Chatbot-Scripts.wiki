@@ -28,7 +28,7 @@ You can identify the html file in two ways, in the filename if you show file ext
 ![](https://i.imgur.com/cmNeyhY.png)  
   
 Now that the file is open it's completely normal to just see a blank page. Just copy the entire URL of the file to your clipboard so it's ready for the next step.   
-![](https://i.imgur.com/6eDz0FL.png)  
+![](https://i.imgur.com/iS1GM8q.png)  
 
 ## Add overlay to streaming software
 The final step to do is to add a new source in your streaming software, you want to add a browser source and insert the URL. You want to leave all the other settings in the browser source properties to default and make sure that `use local file` is **unchecked**.  
