@@ -38,4 +38,4 @@ Here is an example of how the properties for the browser source in Streamlabs OB
   
   
 ### Done  
-You are no all set up to use overlays from scripts in your stream, enjoy!
+You are now all set up to use overlays from scripts in your stream, enjoy!
